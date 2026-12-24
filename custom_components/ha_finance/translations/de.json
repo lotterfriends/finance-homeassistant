@@ -8,7 +8,7 @@
           "url": "Adresse"
         },
         "data_description": {
-          "url": "Beim Add-on wird die interne Adresse vorgeschlagen. Sonst die Adresse, unter der die App im Browser erscheint, z. B. https://finanzen.example.com"
+          "url": "Beim Add-on wird die interne Adresse vorgeschlagen. Sonst die Adresse, unter der die App im Browser erscheint, mit https am Anfang"
         }
       },
       "reconfigure": {
@@ -17,7 +17,7 @@
           "url": "Adresse"
         },
         "data_description": {
-          "url": "Beim Add-on wird die interne Adresse vorgeschlagen. Sonst die Adresse, unter der die App im Browser erscheint, z. B. https://finanzen.example.com"
+          "url": "Beim Add-on wird die interne Adresse vorgeschlagen. Sonst die Adresse, unter der die App im Browser erscheint, mit https am Anfang"
         }
       },
       "login": {
