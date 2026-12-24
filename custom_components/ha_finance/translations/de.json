@@ -1,0 +1,128 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "HA Finance",
+        "description": "Home Assistant liest Kontostände, Ausgaben und Budgets aus HA Finance. Die Integration ändert dort nichts.",
+        "data": {
+          "url": "Adresse"
+        },
+        "data_description": {
+          "url": "Beim Add-on wird die interne Adresse vorgeschlagen. Sonst die Adresse, unter der die App im Browser erscheint, z. B. https://finanzen.example.com"
+        }
+      },
+      "reconfigure": {
+        "title": "Verbindung ändern",
+        "data": {
+          "url": "Adresse"
+        },
+        "data_description": {
+          "url": "Beim Add-on wird die interne Adresse vorgeschlagen. Sonst die Adresse, unter der die App im Browser erscheint, z. B. https://finanzen.example.com"
+        }
+      },
+      "login": {
+        "title": "Anmelden",
+        "description": "HA Finance unter {url} verlangt eine Anmeldung. Am besten einen eigenen Benutzer ohne Einmalcode für Home Assistant anlegen.",
+        "data": {
+          "username": "Benutzername",
+          "password": "Passwort"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unter dieser Adresse antwortet kein HA Finance",
+      "invalid_auth": "Benutzername oder Passwort ist falsch",
+      "invalid_url": "Ungültige Adresse",
+      "redirect": "Die Adresse leitet auf eine andere um. Bitte die endgültige Adresse eintragen, meist mit https://",
+      "root_user": "Der System-Administrator hat keinen Zugriff auf Finanzdaten. Bitte einen anderen Benutzer verwenden",
+      "two_factor": "Dieser Benutzer meldet sich mit Einmalcode an. Bitte einen Benutzer ohne Einmalcode verwenden"
+    },
+    "abort": {
+      "already_configured": "Diese Installation ist bereits eingerichtet",
+      "reauth_successful": "Die Zugangsdaten wurden aktualisiert",
+      "reconfigure_successful": "Die Verbindung wurde aktualisiert"
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "bank_sync": {
+        "name": "Bankabruf",
+        "state_attributes": {
+          "messages": {
+            "name": "Meldungen"
+          }
+        }
+      }
+    },
+    "sensor": {
+      "total_balance": {
+        "name": "Gesamtsaldo"
+      },
+      "month_change": {
+        "name": "Veränderung seit Monatsbeginn"
+      },
+      "income": {
+        "name": "Einnahmen im Monat"
+      },
+      "expenses": {
+        "name": "Ausgaben im Monat"
+      },
+      "expense_forecast": {
+        "name": "Ausgabenprognose"
+      },
+      "pending_income": {
+        "name": "Erwartete Eingänge"
+      },
+      "pending_expenses": {
+        "name": "Erwartete Abbuchungen"
+      },
+      "next_booking": {
+        "name": "Nächste geplante Buchung",
+        "state_attributes": {
+          "booking": {
+            "name": "Buchung"
+          },
+          "amount": {
+            "name": "Betrag"
+          }
+        }
+      },
+      "depot_value": {
+        "name": "Depotwert",
+        "state_attributes": {
+          "gain": {
+            "name": "Gewinn"
+          },
+          "cash": {
+            "name": "Guthaben"
+          }
+        }
+      },
+      "account_balance": {
+        "name": "Kontostand {account}"
+      },
+      "account_last_sync": {
+        "name": "Letzter Abruf {account}"
+      },
+      "budget_remaining": {
+        "name": "Budget {category} verbleibend",
+        "state_attributes": {
+          "budget": {
+            "name": "Budget"
+          },
+          "spent": {
+            "name": "Ausgegeben"
+          }
+        }
+      },
+      "loan_remaining": {
+        "name": "Kredit {loan} Restschuld",
+        "state_attributes": {
+          "progress": {
+            "name": "Getilgt in Prozent"
+          }
+        }
+      }
+    }
+  }
+}

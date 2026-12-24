@@ -1,0 +1,25 @@
+{
+  "entity": {
+    "binary_sensor": {
+      "bank_sync": {
+        "default": "mdi:bank-check",
+        "state": { "on": "mdi:bank-remove" }
+      }
+    },
+    "sensor": {
+      "account_balance": { "default": "mdi:bank" },
+      "account_last_sync": { "default": "mdi:bank-transfer" },
+      "budget_remaining": { "default": "mdi:wallet-outline" },
+      "depot_value": { "default": "mdi:chart-line" },
+      "expense_forecast": { "default": "mdi:crystal-ball" },
+      "expenses": { "default": "mdi:cash-minus" },
+      "income": { "default": "mdi:cash-plus" },
+      "loan_remaining": { "default": "mdi:hand-coin-outline" },
+      "month_change": { "default": "mdi:swap-vertical" },
+      "next_booking": { "default": "mdi:calendar-arrow-right" },
+      "pending_expenses": { "default": "mdi:cash-clock" },
+      "pending_income": { "default": "mdi:cash-clock" },
+      "total_balance": { "default": "mdi:scale-balance" }
+    }
+  }
+}

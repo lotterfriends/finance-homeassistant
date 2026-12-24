@@ -1,0 +1,128 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "HA Finance",
+        "description": "Home Assistant reads balances, expenses and budgets from HA Finance. The integration never changes anything there.",
+        "data": {
+          "url": "Address"
+        },
+        "data_description": {
+          "url": "The internal address is suggested if the app runs on this system. Otherwise use the address you open in the browser, e.g. https://finance.example.com"
+        }
+      },
+      "reconfigure": {
+        "title": "Change connection",
+        "data": {
+          "url": "Address"
+        },
+        "data_description": {
+          "url": "The internal address is suggested if the app runs on this system. Otherwise use the address you open in the browser, e.g. https://finance.example.com"
+        }
+      },
+      "login": {
+        "title": "Sign in",
+        "description": "HA Finance at {url} requires a login. A separate user without one-time codes is recommended for Home Assistant.",
+        "data": {
+          "username": "Username",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "No HA Finance is responding at this address",
+      "invalid_auth": "Wrong username or password",
+      "invalid_url": "Invalid address",
+      "redirect": "The address redirects to another one. Please enter the final address, usually with https://",
+      "root_user": "The system administrator has no access to financial data. Please use another user",
+      "two_factor": "This user signs in with one-time codes. Please use a user without them"
+    },
+    "abort": {
+      "already_configured": "This installation is already configured",
+      "reauth_successful": "The credentials were updated",
+      "reconfigure_successful": "The connection was updated"
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "bank_sync": {
+        "name": "Bank sync",
+        "state_attributes": {
+          "messages": {
+            "name": "Messages"
+          }
+        }
+      }
+    },
+    "sensor": {
+      "total_balance": {
+        "name": "Total balance"
+      },
+      "month_change": {
+        "name": "Change since start of month"
+      },
+      "income": {
+        "name": "Income this month"
+      },
+      "expenses": {
+        "name": "Expenses this month"
+      },
+      "expense_forecast": {
+        "name": "Expense forecast"
+      },
+      "pending_income": {
+        "name": "Expected income"
+      },
+      "pending_expenses": {
+        "name": "Expected debits"
+      },
+      "next_booking": {
+        "name": "Next planned booking",
+        "state_attributes": {
+          "booking": {
+            "name": "Booking"
+          },
+          "amount": {
+            "name": "Amount"
+          }
+        }
+      },
+      "depot_value": {
+        "name": "Depot value",
+        "state_attributes": {
+          "gain": {
+            "name": "Gain"
+          },
+          "cash": {
+            "name": "Cash"
+          }
+        }
+      },
+      "account_balance": {
+        "name": "Balance {account}"
+      },
+      "account_last_sync": {
+        "name": "Last sync {account}"
+      },
+      "budget_remaining": {
+        "name": "Budget {category} remaining",
+        "state_attributes": {
+          "budget": {
+            "name": "Budget"
+          },
+          "spent": {
+            "name": "Spent"
+          }
+        }
+      },
+      "loan_remaining": {
+        "name": "Loan {loan} remaining",
+        "state_attributes": {
+          "progress": {
+            "name": "Percent repaid"
+          }
+        }
+      }
+    }
+  }
+}
